@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Какой тег используется для создания гиперссылки в HTML?",
+    "options": ["link", "href", "a", "ref"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "text": "Какой атрибут тега img описывает изображение для скринридеров?",
+    "options": ["src", "alt", "title", "description"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "text": "Какое CSS-свойство задаёт расстояние между содержимым и границей элемента?",
+    "options": ["margin", "padding", "border", "gap"],
+    "correctAnswerIndex": 1
+  },
+  {
+    "text": "Какое объявление скрывает элемент, убирая его из потока документа?",
+    "options": ["visibility: hidden", "opacity: 0", "display: none", "display: block"],
+    "correctAnswerIndex": 2
+  },
+  {
+    "text": "Какой метод ищет элемент непосредственно по его id?",
+    "options": ["document.querySelector()", "document.getElementById()", "document.findById()", "document.getElement()"],
+    "correctAnswerIndex": 1
+  }
+]
