@@ -18,3 +18,5 @@
 
 npm install
 npm run dev
+
+Сайт: https://vika2323rom-crypto.github.io/frontend-quiz-vue/
